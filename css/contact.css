@@ -1,0 +1,146 @@
+/* ================================================================
+     CONTACT SECTION
+     ================================================================ */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 4rem;
+}
+
+.contact-form-wrapper {
+  background: var(--color-bg-card);
+  padding: 2.5rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-heading);
+  margin-bottom: 0.5rem;
+}
+
+.form-input {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  background: var(--color-bg-2);
+  border: 1px solid var(--color-border);
+  color: var(--color-text);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-body);
+  transition: var(--transition);
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 3px rgba(0, 229, 192, 0.1);
+}
+
+.form-textarea {
+  resize: vertical;
+}
+
+.contact-info-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.contact-info-heading {
+  font-family: var(--font-heading);
+  font-size: 1.8rem;
+  color: var(--color-heading);
+}
+
+.contact-info-text {
+  color: var(--color-text-muted);
+}
+
+.contact-detail {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.contact-icon-wrap {
+  width: 45px;
+  height: 45px;
+  background: rgba(0, 229, 192, 0.1);
+  color: var(--color-accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-size: 1.2rem;
+}
+
+.contact-detail-label {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.contact-detail-value {
+  font-weight: 500;
+  color: var(--color-heading);
+  transition: var(--transition);
+}
+
+.contact-detail-value[href]:hover {
+  color: var(--color-accent);
+}
+
+.social-links {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.social-link {
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--color-border);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(100, 220, 120, 0.06);
+  color: var(--color-text-muted);
+  transition: color var(--transition);
+}
+
+.social-link:hover {
+  background: var(--color-accent);
+  color: var(--color-bg);
+  border-color: var(--color-accent-2);
+  transform: translateY(-2px);
+}
+
+.availability-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  background: rgba(100, 220, 120, 0.06);
+  border-top: 1px solid var(--color-accent-2);
+  border-radius: 50px;
+  width: fit-content;
+}
+
+.avail-dot {
+  width: 8px;
+  height: 8px;
+  background: #00e5c0;
+  border-radius: 50%;
+}

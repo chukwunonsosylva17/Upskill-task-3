@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Okoye Chukwunonso — Aspiring Front-End Developer Portfolio" />
+  <title>Okoye Chukwunonso | Web Developer</title>
+
+  <!-- Google Fonts: Playfair Display + DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- DevIcon for tech skill icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css" />
+
+  <!-- External stylesheet -->
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="./css/index.css" />
+  <link rel="stylesheet" href="./css/about.css" />
+  <link rel="stylesheet" href="./css/skill.css" />
+  <link rel="stylesheet" href="./css/project.css" />
+  <link rel="stylesheet" href="./css/contact.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <header id="top">
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+      <div class="nav-logo">
+        <a href="#home" class="logo-link">
+          <span class="logo-first">Okoye</span> <span class="logo-last">Chukwunonso</span>
+        </a>
+      </div>
+
+      <ul class="nav-links" id="navLinks" role="list">
+        <li><a href="#home"    class="nav-link">Home</a></li>
+        <li><a href="#about"   class="nav-link">About</a></li>
+        <li><a href="#skills"  class="nav-link">Skills</a></li>
+        <li><a href="#projects"class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link cta-nav">Contact</a></li>
+      </ul>
+      
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===================== HERO ===================== -->
+    <section id="home" class="hero" aria-label="Hero section">
+
+      <div class="hero-content">
+        <div class="hero-text">
+
+          <!-- Intro label -->
+          <h1 class="hero-heading">
+            <span class="hero-line1">Hello, I'm</span>
+            <span class="hero-name">Okoye Chukwunonso</span>
+          </h1>
+
+          <p class="hero-tagline">Aspiring Front-End Developer &amp; Creative Problem Solver</p>
+
+          <p class="hero-desc">
+            I craft clean, purposeful web experiences — blending thoughtful code
+            with a sharp eye for design.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View My Work</a>
+            <a href="#contact"  class="btn btn-ghost">Get In Touch</a>
+          </div>
+
+          <!-- Social links -->
+          <div class="hero-social-links">
+            <a href="https://wwgithub.com/chukwunonsosylva17" class="social-link" aria-label="GitHub profile">
+              <i class="fa-brands fa-github" aria-hidden="true"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/okoye-chukwunonso-59a6aa176" class="social-link" aria-label="LinkedIn profile">
+              <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+            </a>
+            <a href="https://www.x.com/Noscaro212Sylva" class="social-link" aria-label="Twitter profile">
+              <i class="fa-brands fa-x-twitter" aria-hidden="true"></i>
+            </a>
+            <a href="#" class="social-link" aria-label="CodePen profile">
+              <i class="fa-brands fa-codepen" aria-hidden="true"></i>
+            </a>
+          </div>
+          
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section id="about" class="about section-pad" aria-label="About Me">
+      <div class="container">
+        <div class="section-label" aria-hidden="true">About</div>
+        <h2 class="section-heading">Who I Am</h2>
+
+        <div class="about-grid">
+
+          <!-- Image column -->
+          <div class="about-img-col">
+
+            <div class="about-img-wrapper">
+              <img src="/images/about.jpeg" alt="Okoye Chukwunonso working at a desk" class="about-img" />
+
+              <!-- Decorative accent -->
+              <div class="about-img-accent" aria-hidden="true"></div>
+            </div>
+
+            <!-- Quick facts card -->
+            <div class="about-facts-card">
+              <div class="fact-item">
+                <i class="fa-solid fa-location-dot fact-icon" aria-hidden="true"></i>
+                <span>Enugu State, Nigeria</span>
+              </div>
+              <div class="fact-item">
+                <i class="fa-solid fa-graduation-cap fact-icon" aria-hidden="true"></i>
+                <span>Mech. Engr. Graduate</span>
+              </div>
+              <div class="fact-item">
+                <i class="fa-solid fa-mug-hot fact-icon" aria-hidden="true"></i>
+                <span>Passion Driving Coder</span>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Text column --> 
+          <div class="about-text-col">
+            <p class="about-para">
+              Hi! I'm Chukwunonso — a Mechanical Engineering graduate passionate about building
+              things for the web. My journey into development started when I became
+              frustrated that I couldn't bring my own ideas to life. That frustration
+              quickly turned into obsession once I wrote my first line of HTML and watched
+              something appear in a browser.
+            </p>
+
+            <p class="about-para">
+              I'm currently focused on mastering the fundamentals of front-end development:
+              HTML5, CSS3, and the art of making things look great on any screen. I love the
+              creative challenge of translating a design into pixel-perfect, accessible code —
+              and I'm endlessly curious about how the best websites on the internet are built.
+            </p>
+
+            <p class="about-para">
+              When I'm not coding, you'll find me hiking local trails, reading about
+              design systems, or experimenting with generative art. I believe that great
+              software is equal parts engineering and storytelling — and I'm here to
+              learn how to do both well.
+            </p>
+
+            <div class="about-highlights">
+              <div class="highlight-item">
+                <span class="highlight-num">1</span>
+                <span class="highlight-label">Year of Study</span>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-num">5+</span>
+                <span class="highlight-label">Projects Built</span>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-num">∞</span>
+                <span class="highlight-label">Things to Learn</span>
+              </div>
+            </div>
+            
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SKILLS ===================== -->
+    <section id="skills" class="skills section-pad" aria-label="Skills">
+      <div class="container">
+
+        <div class="section-label" aria-hidden="true">Skills</div>
+        <h2 class="section-heading">Technologies I've Learned</h2>
+        <p class="section-sub">
+          The tools &amp; technologies I've been working with so far.
+        </p>
+
+        <!-- Skills grid -->
+        <div class="skills-grid" role="list">
+
+          <!-- Skill Card -->
+          <article class="skill-card" role="listitem">
+            <i class="devicon-html5-plain colored skill-icon" aria-hidden="true"></i>
+            <span class="skill-name">HTML5</span>
+            <span class="skill-tag">Markup</span>
+          </article>
+
+          <article class="skill-card" role="listitem">
+            <i class="devicon-css3-plain colored skill-icon" aria-hidden="true"></i>
+            <span class="skill-name">CSS3</span>
+            <span class="skill-tag">Styling</span>
+          </article>
+
+          <article class="skill-card" role="listitem">
+            <i class="fa-brands fa-square-js skill-icon skill-icon-js" aria-hidden="true"></i>
+            <span class="skill-name">JavaScript</span>
+            <span class="skill-tag">Logic</span>
+          </article>
+
+          <article class="skill-card" role="listitem">
+            <i class="devicon-git-plain colored skill-icon" aria-hidden="true"></i>
+            <span class="skill-name">Git</span>
+            <span class="skill-tag">Version Control</span>
+          </article>
+
+          <article class="skill-card" role="listitem">
+            <i class="devicon-github-original skill-icon skill-icon-gh" aria-hidden="true"></i>
+            <span class="skill-name">GitHub</span>
+            <span class="skill-tag">Collaboration</span>
+          </article>
+
+          <article class="skill-card" role="listitem">
+            <i class="devicon-vscode-plain colored skill-icon" aria-hidden="true"></i>
+            <span class="skill-name">VS Code</span>
+            <span class="skill-tag">Editor</span>
+          </article>
+
+          <article class="skill-card" role="listitem">
+            <i class="fa-brands fa-chrome skill-icon skill-icon-chrome" aria-hidden="true"></i>
+            <span class="skill-name">DevTools</span>
+            <span class="skill-tag">Debugging</span>
+          </article>
+
+          <article class="skill-card skill-card--highlight" role="listitem">
+            <i class="fa-solid fa-mobile-screen skill-icon skill-icon-rwd" aria-hidden="true"></i>
+            <span class="skill-name">Responsive Design</span>
+            <span class="skill-tag">CSS / Media Queries</span>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROJECTS ===================== -->
+    <section id="projects" class="projects section-pad" aria-label="Projects">
+      <div class="container">
+
+        <div class="section-label" aria-hidden="true">Projects</div>
+        <h2 class="section-heading">What I've Built</h2>
+        <p class="section-sub">
+          A collection of projects — both completed and in progress.
+        </p>
+
+        <div class="projects-grid">
+
+          <!-- Project Card 1 -->
+          <article class="project-card">
+            <div class="project-img-wrapper">
+              <img
+                src="images/project1.jpg"
+                alt="Travel Agency Website screenshot"
+                class="project-img"
+                onerror="this.src=''; this.parentElement.classList.add('no-img');"
+              />
+              <div class="project-overlay" aria-hidden="true">
+                <div class="project-overlay-content">
+                  <p>A fully responsive multi-page travel agency site with booking forms and destination galleries.</p>
+                </div>
+              </div>
+              <!-- Colored placeholder when no image -->
+              <div class="project-img-placeholder" aria-hidden="true">
+                <i class="fa-solid fa-plane-departure"></i>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-status status-coming">Coming Soon</div>
+              <h3 class="project-title">Travel Agency Website</h3>
+              <p class="project-desc">
+                A responsive landing page for a travel agency featuring destination cards,
+                testimonials, and a contact booking form.
+              </p>
+              <div class="project-tags">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">Flexbox</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link" aria-label="View live demo of Travel Agency Website">
+                  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Live Demo
+                </a>
+                <a href="#" class="project-link project-link--ghost" aria-label="View GitHub code for Travel Agency Website">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i> Code
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project Card 2 -->
+          <article class="project-card">
+            <div class="project-img-wrapper">
+              <img
+                src="images/project2.jpg"
+                alt="Restaurant Website screenshot"
+                class="project-img"
+                onerror="this.src=''; this.parentElement.classList.add('no-img');"
+              />
+              <div class="project-overlay" aria-hidden="true">
+                <div class="project-overlay-content">
+                  <p>An elegant restaurant site with menu sections, photo gallery, and reservation form.</p>
+                </div>
+              </div>
+              <div class="project-img-placeholder" aria-hidden="true">
+                <i class="fa-solid fa-utensils"></i>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-status status-progress">In Progress</div>
+              <h3 class="project-title">Restaurant Website</h3>
+              <p class="project-desc">
+                An elegant restaurant site with menu sections, a photo gallery,
+                and a table reservation form with custom CSS animations.
+              </p>
+              <div class="project-tags">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS Grid</span>
+                <span class="tag">Animations</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link" aria-label="View live demo of Restaurant Website">
+                  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Live Demo
+                </a>
+                <a href="#" class="project-link project-link--ghost" aria-label="View GitHub code for Restaurant Website">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i> Code
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project Card 3 -->
+          <article class="project-card">
+            <div class="project-img-wrapper">
+              <img
+                src="images/project3.jpg"
+                alt="E-commerce Store screenshot"
+                class="project-img"
+                onerror="this.src=''; this.parentElement.classList.add('no-img');"
+              />
+              <div class="project-overlay" aria-hidden="true">
+                <div class="project-overlay-content">
+                  <p>A product-focused store layout with filtering, cart UI, and mobile-first responsive design.</p>
+                </div>
+              </div>
+              <div class="project-img-placeholder" aria-hidden="true">
+                <i class="fa-solid fa-bag-shopping"></i>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-status status-upcoming">Upcoming</div>
+              <h3 class="project-title">E-commerce Store</h3>
+              <p class="project-desc">
+                A product-focused store layout with category filtering,
+                cart UI, and a fully mobile-first responsive design system.
+              </p>
+              <div class="project-tags">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">JavaScript</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link" aria-label="View live demo of E-commerce Store">
+                  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Live Demo
+                </a>
+                <a href="#" class="project-link project-link--ghost" aria-label="View GitHub code for E-commerce Store">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i> Code
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project Card 4 -->
+          <article class="project-card">
+            <div class="project-img-wrapper">
+              <img
+                src="images/project4.jpg"
+                alt="Personal Portfolio screenshot"
+                class="project-img"
+                onerror="this.src=''; this.parentElement.classList.add('no-img');"
+              />
+              <div class="project-overlay" aria-hidden="true">
+                <div class="project-overlay-content">
+                  <p>This portfolio itself — built from scratch to showcase skills, projects, and contact info.</p>
+                </div>
+              </div>
+              <div class="project-img-placeholder" aria-hidden="true">
+                <i class="fa-solid fa-laptop-code"></i>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-status status-done">Completed</div>
+              <h3 class="project-title">Personal Portfolio</h3>
+              <p class="project-desc">
+                This portfolio — built from scratch using semantic HTML5, CSS Grid,
+                and Flexbox with full responsive design across all breakpoints.
+              </p>
+              <div class="project-tags">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS Grid</span>
+                <span class="tag">Responsive</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-link" aria-label="View live demo of Personal Portfolio">
+                  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Live Demo
+                </a>
+                <a href="#" class="project-link project-link--ghost" aria-label="View GitHub code for Personal Portfolio">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i> Code
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section id="contact" class="contact section-pad" aria-label="Contact">
+      <div class="container">
+
+        <div class="section-label" aria-hidden="true">Contact</div>
+        <h2 class="section-heading">Get In Touch</h2>
+        <p class="section-sub">
+          Whether it's a project, an opportunity, or just a conversation — my inbox is open.
+        </p>
+
+        <div class="contact-grid">
+
+          <!-- Contact Form -->
+          <div class="contact-form-col">
+            <div class="contact-form-wrapper">
+              <!-- Note: action/method would connect to a backend or service like Formspree -->
+              <div class="form-group">
+                <label for="name" class="form-label">Your Name</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  class="form-input"
+                  placeholder="Okoye Chukwunonso"
+                  autocomplete="name"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="email" class="form-label">Email Address</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  class="form-input"
+                  placeholder="chukwunonsosylva17@gmailcom"
+                  autocomplete="email"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="subject" class="form-label">Subject</label>
+                <input
+                  type="text"
+                  id="subject"
+                  name="subject"
+                  class="form-input"
+                  placeholder="What's this about?"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="message" class="form-label">Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  class="form-input form-textarea"
+                  placeholder="Tell me what's on your mind..."
+                  rows="5"
+                  required
+                ></textarea>
+              </div>
+
+              <button type="button" class="btn btn-primary btn-full" onclick="handleFormSubmit(this)">
+                <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+                Send Message
+              </button>
+              
+            </div>
+          </div>
+
+          <!-- Contact Info -->
+          <div class="contact-info-col">
+            <div class="contact-info-inner">
+              <h3 class="contact-info-heading">Let's Connect</h3>
+              <p class="contact-info-text">
+                I'm currently looking for internships, freelance gigs, and
+                collaborative projects. If you have an idea or an opportunity —
+                let's talk.
+              </p>
+
+              <div class="contact-detail">
+                <div class="contact-icon-wrap" aria-hidden="true">
+                  <i class="fa-solid fa-envelope"></i>
+                </div>
+                <div>
+                  <p class="contact-detail-label">Email</p>
+                  <a href="mailto:alex@example.com" class="contact-detail-value">okoyechukwunonso17@gmail.com</a>
+                </div>
+              </div>
+
+              <div class="contact-detail">
+                <div class="contact-icon-wrap" aria-hidden="true">
+                  <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <div>
+                  <p class="contact-detail-label">Location</p>
+                  <p class="contact-detail-value">Enugu State, Nigeria</p>
+                </div>
+              </div>
+
+              <!-- Social links -->
+              <div class="social-links">
+                <a href="https://wwgithub.com/chukwunonsosylva17" class="social-link" aria-label="GitHub profile">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/okoye-chukwunonso-59a6aa176" class="social-link" aria-label="LinkedIn profile">
+                  <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+                </a>
+                <a href="https://www.x.com/Noscaro212Sylva" class="social-link" aria-label="Twitter profile">
+                  <i class="fa-brands fa-x-twitter" aria-hidden="true"></i>
+                </a>
+                <a href="#" class="social-link" aria-label="CodePen profile">
+                  <i class="fa-brands fa-codepen" aria-hidden="true"></i>
+                </a>
+              </div>
+
+              <!-- Availability badge -->
+              <div class="availability-badge">
+                <span class="avail-dot" aria-hidden="true"></span>
+                Open to new opportunities
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div class="footer-logo">
+        <span class="logo-first">Okoye</span> <span class="logo-last">Chukwunonso</span>
+      </div>
+      <p class="footer-tagline">Crafting the web, one line at a time.</p>
+      <div class="footer-social">
+        <a href="https://www.github.com/chukwunonsosylva17" class="footer-social-link" aria-label="GitHub">
+          <i class="fa-brands fa-github" aria-hidden="true"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/okoye-chukwunonso-59a6aa176" class="footer-social-link" aria-label="LinkedIn">
+          <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+        </a>
+        <a href="https://www.x.com/Noscaro212Sylva" class="footer-social-link" aria-label="Twitter/X">
+          <i class="fa-brands fa-x-twitter" aria-hidden="true"></i>
+        </a>
+      </div>
+      <p class="footer-copy">&copy; 2026 Okoye Chukwunonso. Built with HTML &amp; CSS.</p>
+    </div>
+  </footer>
+</body>
+</html>
